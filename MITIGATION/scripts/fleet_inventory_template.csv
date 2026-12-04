@@ -1,0 +1,4 @@
+serial,site,owner,role,hardware_rev,firmware,firmware_seen,last_contact,traffic,tested,criticality,case
+STG3-0001,Example HQ roof,N. Okafor,primary,rev-C,2026.01.02.cr71031,2026-11-20,2026-12-04,yes,2026-12-04,high,
+STG3-0002,Example depot store,N. Okafor,spare,rev-B,unknown,,2026-09-01,no,2026-09-01,medium,
+STG3-0003,Remote pump station,J. Alvarez,backup,rev-C,2026.01.02.cr71031,2026-10-30,2026-10-30,no,2026-08-15,critical,

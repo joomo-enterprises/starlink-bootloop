@@ -171,9 +171,11 @@ Closed firmware: there is no code patch. The bundle is labelled
   `part7-fundamental`, `part8-versions`, `part9-chain`, `part10-fix`.
 - GitHub: **github.com/joomo-enterprises/starlink-bootloop** — `main`, release
   **v1.0.0** with `starlink-bootloop-documentation-set.zip`.
-- Download item: kind `download`, slug
+- Download item: `6b12d2c3b454e02b4df6d9e4` — kind `download`, slug
   `starlink-gen-3-bootloop-documentation-set`, series `starlink-part-`,
-  topic slug `endpoints`.
+  topic slug `endpoints`, version v1.0.0, `author: "Site Admin"`, status
+  `active`. Its `series` prefix is what keeps it off the Chrome articles in
+  the same topic.
 - Corpus source (internal archive, not published): the Starlink record in the
   `c2-c3-bugs` corpus, file `22-starlink-firmware-bootloop.md`.
 

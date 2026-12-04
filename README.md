@@ -179,12 +179,27 @@ Closed firmware: there is no code patch. The bundle is labelled
 
 ## Verification record
 
-Filled from the live checks after deploy — see the final rows of this file in
-the release bundle.
+Collected against the live site, Mongo and the release on **5 December 2026**:
 
-- 10/10 canonical article URLs return 200.
-- 2 `article-fig` blocks per article, labelled hero first.
-- All 11 root images and 10 `v1/` companions return 200 by real filename.
-- 0 `/mnt/` paths in any part; 0 donation markers on any article.
-- Exactly one download module per article, matching `starlink-part-`.
-- Release asset downloaded back and hash-matched.
+- **10/10** canonical article URLs return **200** under
+  `/article/endpoints/starlink-part-0N-*`.
+- **2** `figure.article-fig` blocks per article (20 total): labelled hero first
+  with an absolute `https://owlman.info/assets/img/starlink/` URL, unlabeled
+  companion second with `/assets/img/starlink/v1/partN.jpg`.
+- **21/21** images return 200 by real filename: 11 heroes and cover in the root,
+  10 companions under `v1/`. No glob probes were used.
+- **0** `/mnt/` paths and **0** donation markers on any of the ten articles.
+- Exactly **one** `/downloads/item/` id per article —
+  `6b12d2c3b454e02b4df6d9e4`, this series' own item; the Chrome item in the
+  same topic is not shown.
+- Sitemap: **251** URLs, all ten slugs present. Topic `/topic/endpoints`
+  paginates over **2** pages and lists all ten parts. `/archive` returns 200.
+- Item page `/downloads/item/6b12d2c3b454e02b4df6d9e4` returns 200 with
+  `id="support"` and the coffee widget; the article foot carries none.
+- Release asset `starlink-bootloop-documentation-set.zip` (23 entries) downloaded
+  back and SHA-256 matched against the uploaded file; the asset size and hash
+  are recorded on the release and in the download item.
+- App log after the deploy: **0** CRITICAL and **0** Exception lines.
+- `MITIGATION/scripts/check_fleet.py` verified against the template with
+  `--today 2026-12-05`: 7 findings, exit 1; `sha256sum -c MITIGATION/SHA256SUMS`
+  passes for all nine files.
